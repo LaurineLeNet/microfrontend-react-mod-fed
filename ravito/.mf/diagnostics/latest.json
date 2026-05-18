@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/react-react-mod-fed/ravito/node_modules/.federation/tsconfig.a95ccc53a2f3ece10178286af4ff1965.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/react-react-mod-fed/ravito/node_modules/.federation/tsconfig.a95ccc53a2f3ece10178286af4ff1965.json"
+    },
+    "timestamp": 1779126571055
+  }
+}
