@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/ravito/node_modules/.federation/tsconfig.10db4f9c6514cb90e6fc47223c83efe2.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/ravito/node_modules/.federation/tsconfig.75f0f3bfd11388fbb23096c64fd764e5.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/ravito/node_modules/.federation/tsconfig.10db4f9c6514cb90e6fc47223c83efe2.json"
+      "cmd": "npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/ravito/node_modules/.federation/tsconfig.75f0f3bfd11388fbb23096c64fd764e5.json"
     },
-    "timestamp": 1779972789467
+    "timestamp": 1779973890446
   }
 }
