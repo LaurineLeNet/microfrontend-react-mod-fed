@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/athelete/node_modules/.federation/tsconfig.adcef3e452dd7ac61d103269e1b710a4.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/hugocaupert/Projects/microfrontend-react-mod-fed/athelete/node_modules/.federation/tsconfig.33431138dd0247a6f7cce126ab3fb03c.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "npx tsc --project /Users/laurinelenet/Projets/microfrontend-v2/microfrontend-react-mod-fed/athelete/node_modules/.federation/tsconfig.adcef3e452dd7ac61d103269e1b710a4.json"
+      "cmd": "npx tsc --project /Users/hugocaupert/Projects/microfrontend-react-mod-fed/athelete/node_modules/.federation/tsconfig.33431138dd0247a6f7cce126ab3fb03c.json"
     },
-    "timestamp": 1779972786578
+    "timestamp": 1780932995262
   }
 }

@@ -22,12 +22,12 @@ const config = defineConfig({
                 ravito: {
                     type: 'module',
                     name: 'ravito',
-                    entry: 'http://localhost:3001/remoteEntry.js',
+                    entry: 'https://mf-mod-fed-ravito.lenetlaurine.workers.dev/remoteEntry.js',
                 },
                 athelete: {
                     type: 'module',
                     name: 'athelete',
-                    entry: 'http://localhost:3002/remoteEntry.js',
+                    entry: 'https://mf-mod-fed-athelete.lenetlaurine.workers.dev/remoteEntry.js',
                 },
             },
             shared: {
